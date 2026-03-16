@@ -38,7 +38,7 @@
     "requirejs": "^2.3.8",
     "rollup": "^4.57.1",
     "simple-git": "^3.30.0",
-    "sinon": "^21.0.1",
+    "sinon": "^21.0.3",
     "ssri": "^13.0.0",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3",
