@@ -48,7 +48,7 @@
     "vitepress": "2.0.0-alpha.16",
     "vue": "^3.5.27",
     "vue-eslint-parser": "^10.2.0",
-    "yaml": "^2.8.2"
+    "yaml": "^2.8.3"
   },
   "type": "module",
   "exports": {
