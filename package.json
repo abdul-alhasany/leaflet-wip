@@ -45,7 +45,7 @@
     "typescript-eslint": "^8.54.0",
     "ui-event-simulator": "^2.0.0",
     "vite-node": "^5.3.0",
-    "vitepress": "2.0.0-alpha.16",
+    "vitepress": "2.0.0-alpha.17",
     "vue": "^3.5.27",
     "vue-eslint-parser": "^10.2.0",
     "yaml": "^2.8.2"
