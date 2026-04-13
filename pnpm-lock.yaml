@@ -99,8 +99,8 @@ importers:
         specifier: ^11.7.5
         version: 11.7.5
       prosthetic-hand:
-        specifier: ^2.0.0
-        version: 2.0.0
+        specifier: ^2.2.2
+        version: 2.2.2
       requirejs:
         specifier: ^2.3.8
         version: 2.3.8
@@ -1828,11 +1828,12 @@ packages:
 
   glob@10.5.0:
     resolution: {integrity: sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@14.0.0:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
@@ -2521,8 +2522,8 @@ packages:
   property-information@7.1.0:
     resolution: {integrity: sha512-TwEZ+X+yCJmYfL7TPUOcvBZ4QfoT5YenQiJuX//0th53DE6w0xxLEtfK3iyryQFddXuvkIk51EEgrJQ0WJkOmQ==}
 
-  prosthetic-hand@2.0.0:
-    resolution: {integrity: sha512-zr02fZ7Yucmqm1ITlW3SZhJGNegeIG9aoerSh57XgE84D4IWSXLlBqpoh6xunfCMEC7pDRdZtSzyd8dUo3djsQ==}
+  prosthetic-hand@2.2.2:
+    resolution: {integrity: sha512-XlHdVcrymvO1UracjvCTDtBLc8mils3RKvUk3ZlJKJRVsDhJE7Yvou6DUV5DK1peYrm193d7yIlnykUKB3yABQ==}
 
   proxy-from-env@1.1.0:
     resolution: {integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==}
@@ -5503,7 +5504,7 @@ snapshots:
 
   property-information@7.1.0: {}
 
-  prosthetic-hand@2.0.0: {}
+  prosthetic-hand@2.2.2: {}
 
   proxy-from-env@1.1.0: {}
 
