@@ -40,7 +40,7 @@
     "simple-git": "^3.30.0",
     "sinon": "^21.0.1",
     "ssri": "^13.0.0",
-    "tailwindcss": "^4.1.18",
+    "tailwindcss": "^4.2.3",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.54.0",
     "ui-event-simulator": "^2.0.0",
